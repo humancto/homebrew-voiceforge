@@ -17,7 +17,7 @@
 class Voiceforge < Formula
   desc "Local voice runtime — turn terminal events into spoken reactions in any voice"
   homepage "https://github.com/humancto/voice-forge"
-  version "0.2.0"
+  version "0.4.0"
   license "MIT"
 
   # macOS only for now. Linuxbrew users have install.sh.
@@ -26,11 +26,11 @@ class Voiceforge < Formula
   on_macos do
     on_arm do
       url "https://github.com/humancto/voice-forge/releases/download/v#{version}/voiceforge-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "765905ae666bc867d7ef46a8201bca30f2860c28b8813437ec716ed8f35b70d4"
+      sha256 "659d7279c53331209ccfa231ef6e88839de0ffcfce0fc172808a669946874b77"
     end
     on_intel do
       url "https://github.com/humancto/voice-forge/releases/download/v#{version}/voiceforge-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "64455da219a7bc5c10ec387e1aae54a401e7586e196680b43ffe7c2e792c1e78"
+      sha256 "b68c0625fa08a42fcf2dc75eec394521292a1d15b669c835a036a9fb80e1fccd"
     end
   end
 
